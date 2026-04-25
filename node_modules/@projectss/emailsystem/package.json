@@ -1,0 +1,15 @@
+{
+  "name": "@projectss/emailsystem",
+  "version": "1.0.0",
+  "main": "./dist/app.js",
+  "packageManager": "yarn@4.12.0",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@projectss/usermanagement": "workspace:*",
+    "@types/express": "^5.0.6"
+  }
+}

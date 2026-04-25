@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "name": "projectss",
+  "packageManager": "yarn@4.12.0",
+  "workspaces": [
+    "usermanagement",
+    "emailsystem"
+  ]
+}
